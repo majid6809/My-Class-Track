@@ -1,0 +1,7 @@
+branches: [main]
+const x = [map, mb];
+refs: [mct] and [m]
+plain [zz] ok
+[[m]]
+a[mb]c
+end
